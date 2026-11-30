@@ -71,21 +71,22 @@ The student will work directly on the experiment as a part of a team involving u
 <summary>Click to open list of past members</summary>
 
 <ul>
-    <li> Oliver Hughes ([thesis](https://etheses.durham.ac.uk/id/eprint/16338/) 2025) <\li>
-    <li> Max Festenstein ([thesis](https://etheses.durham.ac.uk/id/eprint/14947/) 2023) <\li>
-    <li> Nick Spong ([thesis](https://etheses.durham.ac.uk/id/eprint/14318/) 2022) <\li>
-    <li> Teodora Ilieva ([thesis](https://etheses.durham.ac.uk/id/eprint/13381/) 2019) <\li>
-    <li> Simon Ball ([thesis](https://etheses.durham.ac.uk/id/eprint/12385/) 2017) <\li>
-    <li> Hannes Busche ([thesis](https://etheses.durham.ac.uk/id/eprint/12238/) 2017) <\li>
-    <li> Nikola Sibalic ([thesis](https://etheses.durham.ac.uk/id/eprint/12224/) 2017) <\li>
-    <li> David Paredes ([thesis](https://etheses.durham.ac.uk/id/eprint/10889/) 2014) <\li>
-    <li> Dan Maxwell ([thesis](https://etheses.durham.ac.uk/id/eprint/7757/) 2013) <\li>
-    <li> Chris Carr ([thesis](https://etheses.durham.ac.uk/id/eprint/8450/) 2013) <\li>
-    <li> Richard Abel ([thesis](https://etheses.durham.ac.uk/id/eprint/1405/) 2011) <\li>
-    <li> Jonathan Pritchard ([thesis](https://etheses.durham.ac.uk/id/eprint/782/) 2011) <\li>
-    <li> Monsit Tanasittikosol ([thesis](https://etheses.durham.ac.uk/id/eprint/3287/) 2011) <\li>
-    <li> Mark Bason ([thesis](https://etheses.durham.ac.uk/id/eprint/91/) 2009) <\li>
-    <li> Kevin Weatherill ([thesis](https://etheses.durham.ac.uk/id/eprint/2310/) 2007) <\li>
+    <li>Oliver Hughes (2025): <a href="https://etheses.durham.ac.uk/id/eprint/16338/">thesis</a></li>
+    <li>Max Festenstein (2023):<a href="https://etheses.durham.ac.uk/id/eprint/14947/">thesis</a></li>
+    <li>Nick Spong (2022): <a href="https://etheses.durham.ac.uk/id/eprint/14318/">thesis</a></li>
+    <li>Teodora Ilieva (2019): <a href="https://etheses.durham.ac.uk/id/eprint/13381/">thesis</a></li>
+    <li>Simon Ball (2017): <a href="https://etheses.durham.ac.uk/id/eprint/12385/">thesis</a></li>
+    <li>Hannes Busche (2017): <a href="https://etheses.durham.ac.uk/id/eprint/12238/">thesis</a></li>
+    <li>Nikola Sibalic (2017): <a href="https://etheses.durham.ac.uk/id/eprint/12224/">thesis</a></li>
+    <li>David Paredes (2014): <a href="https://etheses.durham.ac.uk/id/eprint/10889/">thesis</a></li>
+    <li>Dan Maxwell (2013): <a href="https://etheses.durham.ac.uk/id/eprint/7757/">thesis</a></li>
+    <li>Chris Carr (2013): <a href="https://etheses.durham.ac.uk/id/eprint/8450/">thesis</a></li>
+    <li>Richard Abel (2011): <a href="https://etheses.durham.ac.uk/id/eprint/1405/">thesis</a></li>
+    <li>Jonathan Pritchard (2011): <a href="https://etheses.durham.ac.uk/id/eprint/782/">thesis</a></li>
+    <li>Monsit Tanasittikosol (2011): <a href="https://etheses.durham.ac.uk/id/eprint/3287/">thesis</a></li>
+    <li>Mark Bason (2009): <a href="https://etheses.durham.ac.uk/id/eprint/91/">thesis</a></li>
+    <li>Kevin Weatherill (2007): <a href="https://etheses.durham.ac.uk/id/eprint/2310/">thesis</a></li>
+</ul>
     
 </ul>
 
