@@ -59,18 +59,6 @@ The student will work directly on the experiment as a part of a team involving u
 
 <br>
 
-## Selected Publications and Preprints
-
-- R. Wolfendale, P. Koehler, K. Wadenpfuhl, R. Mellor, J. Hulse, K. Weatherill, A. Reinhard and C.S. Adams: *Observation of a Forster Resonance in a Heated Rydberg Atom Ensemble*, [arXiv:2611.34729](https://arxiv.org/pdf/2611.34729) 
-- K. Wadenpfuhl, A. Reinhard, O. Hughes, L. Downes, K. Weatherill and C.S. Adams: *Switching Rydberg interactions by three orders of magnitude using a terahertz field*, [arXiv:2605.18664](https://arxiv.org/pdf/2605.18664)
-- K. Wadenpfuhl and C.S. Adams: *Unravelling the Structures in the van der Waals Interactions of Alkali Rydberg Atoms*, [PRA **111**, 062803 (2025)](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.111.062803)
-- K. Wadenpfuhl and C.S. Adams: *Emergence of Synchronization in a Driven-Dissipative Hot Rydberg Vapor*, [PRL **131**, 143002 (2023)](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.131.143002)
-- N.L.R. Spong, Y. Jiao, O.D.W. Hughes, K.J. Weatherill, I. Lesanovsky and C.S. Adams: *Collectively encoded Rydberg Qubit*, [PRL **127**, 063604 (2021)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.127.063604)
-- H. Busche, P. Huillery, S.W. Ball, T. Ilieva, M.P.A. Jones, and C.S. Adams: *Contactless nonlinear optics mediated by long-range Rydberg interactions*, [Nature Physics **13**, 655-658 (2017)](https://www.nature.com/articles/nphys4058)
-- N. Sibalic, J.D. Pritchard, C.S. Adams and K.J. Weatherill: *ARC: An open-source library for calculating properties of alkali Rydberg atoms*, [Comp. Phys. Comm. **220**, 319-331 (2017)](https://www.sciencedirect.com/science/article/pii/S0010465517301972)
-
-<br>
-
 ## Current Team Members
 
 - [Stuart Adams](https://www.durham.ac.uk/staff/c-s-adams/) (PI)
@@ -99,9 +87,18 @@ The student will work directly on the experiment as a part of a team involving u
     <li>Mark Bason (2009): <a href="https://etheses.durham.ac.uk/id/eprint/91/">thesis</a></li>
     <li>Kevin Weatherill (2007): <a href="https://etheses.durham.ac.uk/id/eprint/2310/">thesis</a></li>
 </ul>
-    
-</ul>
 
 </details>
 
 
+<br>
+
+## Selected Publications and Preprints
+
+- R. Wolfendale, P. Koehler, K. Wadenpfuhl, R. Mellor, J. Hulse, K. Weatherill, A. Reinhard and C.S. Adams: *Observation of a Forster Resonance in a Heated Rydberg Atom Ensemble*, [arXiv:2611.34729](https://arxiv.org/pdf/2611.34729) 
+- K. Wadenpfuhl, A. Reinhard, O. Hughes, L. Downes, K. Weatherill and C.S. Adams: *Switching Rydberg interactions by three orders of magnitude using a terahertz field*, [arXiv:2605.18664](https://arxiv.org/pdf/2605.18664)
+- K. Wadenpfuhl and C.S. Adams: *Unravelling the Structures in the van der Waals Interactions of Alkali Rydberg Atoms*, [PRA **111**, 062803 (2025)](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.111.062803)
+- K. Wadenpfuhl and C.S. Adams: *Emergence of Synchronization in a Driven-Dissipative Hot Rydberg Vapor*, [PRL **131**, 143002 (2023)](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.131.143002)
+- N.L.R. Spong, Y. Jiao, O.D.W. Hughes, K.J. Weatherill, I. Lesanovsky and C.S. Adams: *Collectively encoded Rydberg Qubit*, [PRL **127**, 063604 (2021)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.127.063604)
+- H. Busche, P. Huillery, S.W. Ball, T. Ilieva, M.P.A. Jones, and C.S. Adams: *Contactless nonlinear optics mediated by long-range Rydberg interactions*, [Nature Physics **13**, 655-658 (2017)](https://www.nature.com/articles/nphys4058)
+- N. Sibalic, J.D. Pritchard, C.S. Adams and K.J. Weatherill: *ARC: An open-source library for calculating properties of alkali Rydberg atoms*, [Comp. Phys. Comm. **220**, 319-331 (2017)](https://www.sciencedirect.com/science/article/pii/S0010465517301972)
