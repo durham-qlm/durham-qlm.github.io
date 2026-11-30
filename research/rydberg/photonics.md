@@ -77,3 +77,29 @@ The student will work directly on the experiment as a part of a team involving u
 - N.L.R. Spong, Y. Jiao, O.D.W. Hughes, K.J. Weatherill, I. Lesanovsky and C.S. Adams: *Collectively encoded Rydberg Qubit*, [PRL **127**, 063604 (2021)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.127.063604)
 - H. Busche, P. Huillery, S.W. Ball, T. Ilieva, M.P.A. Jones, and C.S. Adams: *Contactless nonlinear optics mediated by long-range Rydberg interactions*, [Nature Physics **13**, 655-658 (2017)](https://www.nature.com/articles/nphys4058)
 - N. Sibalic, J.D. Pritchard, C.S. Adams and K.J. Weatherill: *ARC: An open-source library for calculating properties of alkali Rydberg atoms*, [Comp. Phys. Comm. **220**, 319-331 (2017)](https://www.sciencedirect.com/science/article/pii/S0010465517301972)
+
+
+<h4> Past Members </h4>
+<details>
+<summary>Click to open list of past members</summary>
+
+<ul>
+    <li> Oliver Hughes ([thesis](https://etheses.durham.ac.uk/id/eprint/16338/) 2025) <\li>
+    <li> Max Festenstein ([thesis](https://etheses.durham.ac.uk/id/eprint/14947/) 2023) <\li>
+    <li> Nick Spong ([thesis](https://etheses.durham.ac.uk/id/eprint/14318/) 2022) <\li>
+    <li> Teodora Ilieva ([thesis](https://etheses.durham.ac.uk/id/eprint/13381/) 2019) <\li>
+    <li> Simon Ball ([thesis](https://etheses.durham.ac.uk/id/eprint/12385/) 2017) <\li>
+    <li> Hannes Busche ([thesis](https://etheses.durham.ac.uk/id/eprint/12238/) 2017) <\li>
+    <li> Nikola Sibalic ([thesis](https://etheses.durham.ac.uk/id/eprint/12224/) 2017) <\li>
+    <li> David Paredes ([thesis](https://etheses.durham.ac.uk/id/eprint/10889/) 2014) <\li>
+    <li> Dan Maxwell ([thesis](https://etheses.durham.ac.uk/id/eprint/7757/) 2013) <\li>
+    <li> Chris Carr ([thesis](https://etheses.durham.ac.uk/id/eprint/8450/) 2013) <\li>
+    <li> Richard Abel ([thesis](https://etheses.durham.ac.uk/id/eprint/1405/) 2011) <\li>
+    <li> Jonathan Pritchard ([thesis](https://etheses.durham.ac.uk/id/eprint/782/) 2011) <\li>
+    <li> Monsit Tanasittikosol ([thesis](https://etheses.durham.ac.uk/id/eprint/3287/) 2011) <\li>
+    <li> Mark Bason ([thesis](https://etheses.durham.ac.uk/id/eprint/91/) 2009) <\li>
+    <li> Kevin Weatherill ([thesis](https://etheses.durham.ac.uk/id/eprint/2310/) 2007) <\li>
+    
+</ul>
+
+</details>
