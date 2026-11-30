@@ -72,7 +72,7 @@ The student will work directly on the experiment as a part of a team involving u
 
 <ul>
     <li>Oliver Hughes (2025): <a href="https://etheses.durham.ac.uk/id/eprint/16338/">thesis</a></li>
-    <li>Max Festenstein (2023):<a href="https://etheses.durham.ac.uk/id/eprint/14947/">thesis</a></li>
+    <li>Max Festenstein (2023): <a href="https://etheses.durham.ac.uk/id/eprint/14947/">thesis</a></li>
     <li>Nick Spong (2022): <a href="https://etheses.durham.ac.uk/id/eprint/14318/">thesis</a></li>
     <li>Teodora Ilieva (2019): <a href="https://etheses.durham.ac.uk/id/eprint/13381/">thesis</a></li>
     <li>Simon Ball (2017): <a href="https://etheses.durham.ac.uk/id/eprint/12385/">thesis</a></li>
